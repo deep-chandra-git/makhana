@@ -10,8 +10,7 @@ __pycache__/
 # Environment variables
 .env
 
-# SQLite database
-db.sqlite3
+
 
 # Static files
 staticfiles/
